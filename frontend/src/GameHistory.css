@@ -1,0 +1,106 @@
+/* Premium dark neon style */
+.card {
+  background: linear-gradient(145deg, #89b97a, #2a2a2a);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.8);
+}
+
+/* Header gradient */
+.card-header {
+  background: linear-gradient(90deg, #6e9180, #558594);
+  color: #000;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 16px 16px 0 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+  transition: all 0.3s ease;
+}
+
+/* Table */
+.table {
+  background: rgba(226, 31, 210, 0.05);
+  border-collapse: separate !important;
+  border-spacing: 0;
+}
+
+.table tbody td {
+  transition: all 0.3s ease;
+}
+
+.table tbody tr:hover td {
+  background: rgba(88, 168, 131, 0.05);
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}
+
+/* Number colors */
+.text-success {
+  color: #00ff88 !important;
+  font-weight: 700;
+}
+
+.text-violet {
+  color: #322c81 !important;
+  font-weight: 700;
+}
+
+/* Color dots with glow */
+.table tbody span.rounded-circle {
+  display: inline-block;
+  transition: all 0.3s ease;
+  animation: glow 1.5s infinite alternate;
+}
+
+
+
+/* ✨ New row animation */
+.new-row {
+  animation: slideGlow 0.6s ease-out;
+}
+
+@keyframes slideGlow {
+  from {
+    transform: translateY(-10px);
+    background: rgba(255,215,0,0.2);
+  }
+  to {
+    transform: translateY(0);
+    background: transparent;
+  }
+}
+
+/* 🎯 Winner highlight */
+.winner-glow {
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.9);
+  animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+
+/* 🎨 Dots */
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot.green { background: #28a745; }
+.dot.red { background: #dc3545; }
+.dot.violet { background: #6f42c1; }
+
+/* Premium header */
+.premium-header {
+  background: linear-gradient(135deg,#ff416c,#ff4b2b);
+  color: white;
+}

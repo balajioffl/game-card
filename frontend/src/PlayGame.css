@@ -1,0 +1,203 @@
+/* Import Google Font */
+
+/* FULL PAGE BACKGROUND */
+body {
+  margin: 0;
+  padding: 0;
+  background: url("/src/assets/imagebg.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+/* GAME CONTAINER */
+.container-body {
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(45deg, #00ff88, #00c3ff);
+      margin-top: 80px;
+}
+
+
+
+/* WALLET CARD */
+.card.rounded-4.shadow.mb-3.mt-3 {
+  background: linear-gradient(145deg, #1c1c1c, #2a2a2a);
+  color: #fff;
+  border: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.card.rounded-4.shadow.mb-3.mt-3:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7);
+}
+
+.card.rounded-4.shadow.mb-3.mt-3 h4 {
+  background: linear-gradient(90deg, #ffb347, #ffcc33);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* TIMER CARD */
+.card.rounded-4.mb-3 {
+  background: linear-gradient(145deg, #1c1c1c, #2a2a2a);
+  color: #fff;
+  border: none;
+  box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card.rounded-4.mb-3 b {
+  color: #ffb347;
+  font-weight: 700;
+  font-size: 1.2rem;
+  animation: pulse 1.2s infinite;
+}
+
+/* COLORS BUTTONS */
+.btn.btn-success {
+  background: linear-gradient(90deg, #00ff88, #00c3ff);
+  border: none;
+  color: #000;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn.btn-success:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00ff88, 0 0 25px #00c3ff;
+}
+
+.btn.btn-danger {
+  background: linear-gradient(90deg, #ff4e50, #f9d423);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn.btn-danger:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff4e50, 0 0 25px #f9d423;
+}
+
+.btn.btn-secondary {
+  background: linear-gradient(90deg, #a29bfe, #6c5ce7);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn.btn-secondary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #a29bfe, 0 0 25px #6c5ce7;
+}
+
+/* BIG/SMALL BUTTONS */
+.btn.btn-warning {
+  background: linear-gradient(90deg, #f6d365, #fda085);
+  border: none;
+  color: #000;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn.btn-warning:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #f6d365, 0 0 20px #fda085;
+}
+
+.btn.btn-primary {
+  background: linear-gradient(90deg, #89f7fe, #66a6ff);
+  border: none;
+  color: #000;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #89f7fe, 0 0 20px #66a6ff;
+}
+
+/* NUMBERS */
+.btn.rounded-circle {
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn.rounded-circle:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.5);
+}
+
+/* MODAL */
+.modal.fade.show.d-block {
+  background: rgba(0, 0, 0, 0.75);
+}
+
+.modal-content.rounded-4.overflow-hidden {
+  background: linear-gradient(145deg, #1c1c1c, #2a2a2a);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  color: #fff;
+  animation: modalIn 0.3s ease;
+}
+
+/* MODAL HEADER */
+.modal-content .bg-success {
+  background: linear-gradient(90deg, #00ff88, #00c3ff);
+  color: #000;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* MODAL BUTTONS */
+.btn.btn-dark {
+  background: #555;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn.btn-dark:hover {
+  background: #777;
+  transform: scale(1.05);
+}
+
+.btn.btn-success {
+  background: linear-gradient(90deg, #00ff88, #00c3ff);
+  color: #000;
+  font-weight: 600;
+}
+
+.btn.btn-success:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00ff88, 0 0 25px #00c3ff;
+}
+
+/* MULTIPLIER BUTTONS */
+.btn.btn-outline-success {
+  color: #00ff88;
+  border-color: #00ff88;
+  transition: all 0.3s ease;
+}
+
+.btn.btn-outline-success:hover {
+  background: #00ff88;
+  color: #000;
+  box-shadow: 0 0 12px #00ff88;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+@keyframes modalIn {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

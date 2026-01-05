@@ -1,0 +1,89 @@
+
+.custom-navbar {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+/* LOGO */
+.brand-logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  background: linear-gradient(45deg, #00ff88, #00c3ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* NAV LINKS */
+.nav-anim {
+  position: relative;
+  font-weight: 500;
+  color: #333 !important;
+  transition: all 0.3s ease;
+}
+
+.nav-anim::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(45deg, #00ff88, #00c3ff);
+  transition: width 0.3s ease;
+}
+
+.nav-anim:hover::after {
+  width: 100%;
+}
+
+.nav-anim:hover {
+  color: #000 !important;
+}
+
+/* REGISTER BUTTON */
+.btn-glow-nav {
+  background: linear-gradient(45deg, #00ff88, #00c3ff);
+  border-radius: 30px;
+  font-weight: 600;
+  box-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+  transition: all 0.3s ease;
+}
+
+.btn-glow-nav:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 30px rgba(0, 255, 136, 0.8);
+}
+
+/* DROPDOWN */
+.dropdown-menu {
+  border-radius: 14px;
+  border: none;
+  padding: 10px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.dropdown-animate {
+  animation: dropdownFade 0.3s ease;
+}
+
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE FIX */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}

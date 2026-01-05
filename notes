@@ -1,0 +1,11 @@
+# import pymysql
+# pymysql.install_as_MySQLdb()
+# 2:52
+# pip install pymysql
+# 2:53
+# python3 manage.py makemigrations
+# 2:54
+# python3 manage.py migrate
+
+
+

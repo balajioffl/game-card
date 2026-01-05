@@ -1,0 +1,99 @@
+
+.register-page {
+  min-height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1531058020387-3be344556be6");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.register-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.8),
+    rgba(0, 0, 0, 0.9)
+  );
+}
+
+.register-wrapper {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CARD */
+.register-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  padding: 38px;
+  border-radius: 22px;
+  max-width: 430px;
+  width: 100%;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+}
+
+.brand-text {
+  font-weight: 700;
+  background: linear-gradient(45deg, #00ff88, #00c3ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* INPUT */
+.input-group-text {
+  background: transparent;
+  border-right: none;
+}
+
+.form-control {
+  border-left: none;
+  height: 48px;
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: #00c3ff;
+}
+
+/* OTP */
+.btn-otp {
+  background: #198754;
+  color: white;
+  font-weight: 600;
+}
+
+.btn-otp:hover {
+  background: #157347;
+}
+
+/* REGISTER BTN */
+.btn-glow-register {
+  background: linear-gradient(45deg, #00ff88, #00c3ff);
+  font-weight: 600;
+  padding: 12px;
+  border-radius: 30px;
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+  transition: all 0.3s ease;
+}
+
+.btn-glow-register:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(0, 255, 136, 0.8);
+}
+
+/* LOGIN LINK */
+.login-link {
+  cursor: pointer;
+  font-weight: 600;
+  background: linear-gradient(45deg, #00ff88, #00c3ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
